@@ -1,0 +1,38 @@
+version: "2"
+
+linters:
+  default: none
+  enable:
+    - unused
+    - errcheck
+    - staticcheck
+    - revive
+    - govet
+    - lll
+    - cyclop
+    - usestdlibvars
+    - usetesting
+    - tparallel
+    - ineffassign
+    - makezero
+    - mirror
+    - misspell
+    - nestif
+  settings:
+    govet:
+      enable:
+        - shadow
+    cyclop:
+      max-complexity: 19
+  exclusions:
+    rules:
+      - path: '(.+)_test\.go'
+        linters:
+          - cyclop
+          - nestif
+      - text: 'shadow: declaration of "err"'
+        linters:
+          - govet
+
+issues:
+  uniq-by-line: false

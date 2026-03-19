@@ -1,0 +1,10 @@
+# Directories
+vendor/
+.vscode/
+.idea/
+bin/
+
+# Files
+.DS_Store
+local.env
+dev.env
