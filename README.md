@@ -3,6 +3,9 @@
 [![Go Reference](https://pkg.go.dev/badge/github.com/JRCasanova/yaarchive.svg)](https://pkg.go.dev/github.com/JRCasanova/yaarchive)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
+<img width="1024" height="1024" alt="yaarchive-mascot" src="https://github.com/user-attachments/assets/8a39ae03-ee48-40ff-8388-68c6e31699cd" />
+
+
 `yaarchive` is a Go module for archive manipulation with an ergonomic, production-ready API. It stands for *Yet Another Archive*.
 
 The module contains the package [`yazip`](./yazip), which wraps the standard library zip APIs with filtering, path transforms, security limits, overwrite controls, structured logging and early context cancelation.
